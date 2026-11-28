@@ -4,7 +4,7 @@ const websiteSchema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
   name: "ExamLabel",
-  url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+  url: process.env.NEXT_PUBLIC_SITE_URL ?? "https://examlabel.pages.dev",
   description: "Online exam label generator for schools and institutions.",
 };
 
