@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 
-export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000");
+export const siteUrl = new URL(process.env.NEXT_PUBLIC_SITE_URL ?? "https://examlabel.pages.dev");
 
 export type SeoPage = {
   slug: string; title: string; description: string; eyebrow: string; heading: string; intro: string;
